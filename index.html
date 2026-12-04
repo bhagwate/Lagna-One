@@ -31,6 +31,49 @@
     .description li { margin-bottom: 0.5rem; }
     .iframe-container { display: flex; justify-content: center; align-items: center; }
     footer { text-align: center; font-size: 0.9rem; padding: 1rem; color: #777; }
+
+    /* LagnaOne speciality hero — scoped to this section only */
+    .lagna-hero {
+      margin: 1.7rem 0 2rem;
+      padding: 1.35rem;
+      border: 1px solid #e6dce9;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #fbf8fc 0%, #f5f8f7 58%, #fff8ef 100%);
+      box-shadow: 0 8px 24px rgba(72, 52, 77, 0.07);
+    }
+    .lagna-hero-heading { text-align: center; margin: 0 auto 1.15rem; max-width: 680px; }
+    .lagna-hero-kicker {
+      display: inline-block; margin-bottom: 8px; padding: 5px 12px;
+      border-radius: 999px; background: #eee6f0; color: #735475;
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+    .lagna-hero h3 { margin: 0 0 8px; color: #49334f; font-size: 1.55rem; line-height: 1.25; }
+    .lagna-hero-heading p { margin: 0; color: #5d5960; font-size: 0.98rem; line-height: 1.55; }
+    .lagna-hero-points {
+      display: flex; justify-content: center; flex-wrap: wrap; gap: 8px;
+      margin: 1rem 0 1.2rem;
+    }
+    .lagna-hero-points span {
+      padding: 6px 11px; border-radius: 999px; background: #fff;
+      border: 1px solid #e5dce7; color: #5c4861; font-size: 0.82rem; font-weight: 650;
+    }
+    .lagna-hero-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .lagna-hero-card {
+      padding: 14px 15px; border-radius: 13px; background: rgba(255,255,255,0.88);
+      border: 1px solid #ebe6eb;
+    }
+    .lagna-hero-card h4 { margin: 0 0 8px; color: #725174; font-size: 1rem; }
+    .lagna-hero-card ul { margin: 0; padding-left: 1.15rem; }
+    .lagna-hero-card li { margin: 0 0 7px; color: #454149; font-size: 0.91rem; line-height: 1.45; }
+    .lagna-hero-card li:last-child { margin-bottom: 0; }
+    .lagna-hero-card strong { color: #49334f; }
+    @media (max-width: 620px) {
+      .lagna-hero { padding: 1rem; margin-top: 1.3rem; }
+      .lagna-hero h3 { font-size: 1.3rem; }
+      .lagna-hero-grid { grid-template-columns: 1fr; }
+      .lagna-hero-card { padding: 13px; }
+    }
   </style>
 </head>
 <body>
@@ -81,6 +124,62 @@
 
       <h2>Introduction to Free, Offline Vedic Astrology Software</h2>
       <p>Welcome to LagnaOne, a super-easy tool designed for Jyotiṣa students, enthusiasts, professionals and seekers — a <strong>100% offline Vedic astrology software</strong> that’s completely free of cost, ad-free and will remain so forever. Crafted with passion and precision, this <strong>cross-platform application</strong> brings the ancient wisdom of Vedic astrology to your fingertips, offering high flexibility, modern design, and zero-cost accessibility with no internet connection.</p>
+
+      <section class="lagna-hero" aria-labelledby="lagna-hero-title">
+        <div class="lagna-hero-heading">
+          <span class="lagna-hero-kicker">One integrated Jyotiṣa workspace</span>
+          <!--<h3 id="lagna-hero-title">Traditional depth. Modern tools. No compromises.</h3>-->
+          <p>Explore an unusually broad collection of Parāśara, Nāḍi and practical predictive tools in one elegant desktop application — built for learning, research, teaching and professional chart work.</p>
+          <div class="lagna-hero-points" aria-label="LagnaOne highlights">
+            <span>Windows · macOS · Linux</span>
+            <span>100% free — no paid edition</span>
+            <span>Works completely offline</span>
+          </div>
+        </div>
+
+        <div class="lagna-hero-grid">
+          <article class="lagna-hero-card">
+            <h4>01 · A complete desktop experience</h4>
+            <ul>
+              <li><strong>True cross-platform support:</strong> runs on Windows, macOS and Linux without a simulator or middleware.</li>
+              <li><strong>Full-featured and forever free:</strong> no paid version, subscriptions or feature tiers.</li>
+              <li><strong>Comprehensive reporting:</strong> practical reporting tools with fully working PDF and HTML exports.</li>
+              <li><strong>Private and portable:</strong> once downloaded, LagnaOne works without a network connection.</li>
+            </ul>
+          </article>
+
+          <article class="lagna-hero-card">
+            <h4>02 · Charts, timing and visual analysis</h4>
+            <ul>
+              <li><strong>Elegant charts and vargas:</strong> divisional charts with Nāḍi-āṃśa, displayed in North, South and East Indian formats.</li>
+              <li><strong>Quick timing tools:</strong> easy access to daśās, transits and six types of progressions.</li>
+              <li><strong>Chakra systems:</strong> Sudarśana, Sarvatobhadra, Nakṣatra and Navatārā chakras, among others.</li>
+              <li><strong>Detailed calculations:</strong> comprehensive aṣṭakavarga, special sphuṭas and sahams.</li>
+            </ul>
+          </article>
+
+          <article class="lagna-hero-card">
+            <h4>03 · Classical systems and deeper calculations</h4>
+            <ul>
+              <li><strong>Full pañcāṅga:</strong> highly customisable horā timings, including house results.</li>
+              <li><strong>Nāḍi methods:</strong> R.G. Rao’s Bhrigu Nandi Nāḍi chart and Meena Nāḍi calculations (R.G. Row and N.V. Raghavachary).</li>
+              <li><strong>Planetary assessment:</strong> ṣaḍ-balas, friendships, avasthās, planetary specialities and yogas.</li>
+              <li><strong>Annual charts:</strong> detailed Varṣaphala and Tithi Praveśa, each with its own daśās.</li>
+              <li><strong>Integrated perspectives:</strong> planetary placement across root-to-crown chakras, with numerology and Āyurveda-based productive-hour integration.</li>
+            </ul>
+          </article>
+
+          <article class="lagna-hero-card">
+            <h4>04 · Learning, prediction and teaching</h4>
+            <ul>
+              <li><strong>Dedicated Student’s Corner:</strong> Functional Nature of Planets, Planets for House Prediction, House Analysis (Planets’ Role), and Chart Analysis tools and pointers.</li>
+              <li><strong>Advanced predictive aids:</strong> active houses during daśās, Sūrya/Chandra Nakṣatra Bindus, and upcoming transits.</li>
+              <li><strong>Transit scorecard:</strong> planetary transit scoring for a birth horoscope, with yearly nakṣatra predictions.</li>
+              <li><strong>Teacher-friendly Training Mode:</strong> display North and South Indian charts together on screen for live explanation and comparison.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
       
       <span style="color: #835d80; text-align: center; display: block;"><strong>Short user interface demo - LagnaOne</strong></span>
       <div class="iframe-container">
